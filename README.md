@@ -19,8 +19,8 @@
 
 ### About
 
-- 🛠 **Fullstack Software Engineer** at the **Financial Monitoring Agency of Kazakhstan**. One of two engineers running its on-prem platform: Proxmox VE, Kubernetes (Talos, k3s) with GitOps, SSO, secrets, networking and monitoring.
-- 🧠 Operate a multi-node **H200 GPU** cluster that serves LLMs on vLLM behind an OpenAI-compatible gateway (+32% Gemma-4-31B throughput per GPU from bf16 and speculative decoding); building our own inference engine in Rust and C++/CUDA to run alongside it.
+- 🛠 **Fullstack Software Engineer** at the **Financial Monitoring Agency of Kazakhstan**. Building and operating its on-prem platform: Proxmox VE, Kubernetes (Talos, k3s) with GitOps, SSO, secrets, networking and monitoring.
+- 🧠 Operate **H200 GPU** infrastructure serving LLMs on vLLM behind an OpenAI-compatible gateway (+32% Gemma-4-31B throughput per GPU from bf16 and speculative decoding); building our own inference engine in Rust and C++/CUDA to run alongside it.
 - 🐍 Build data pipelines on top of it: procurement-risk analytics and media monitoring with millions of records on PostgreSQL, ClickHouse and S3, classified by LLMs on our own GPUs.
 - 🧪 Pragmatic about **DDD, dependency injection, integration tests on ephemeral Postgres**, and CI/CD that doesn't lie.
 - 🦀 Reach for **Rust** when Python is the wrong tool: proxies, e-signature middleware, data migration and reconciliation.
@@ -102,7 +102,7 @@ Linux · Bash · Make · just · Poetry · uv · ruff · ty · mypy · pytest ·
 
 | Repo | Stack | What it does |
 |------|-------|--------------|
-| [**OpenNCALayer**](https://github.com/arynyklas/OpenNCALayer) ⭐ 9 | Rust · WASM · Slint | Open-source, cross-platform replacement for Kazakhstan's NCALayer (Windows incl. Win7, macOS, Linux): drop-in `wss://127.0.0.1:13579`, browser extension (no root CA required), WASM-sandboxed plugins (35 ported modules), TUF-signed auto-updates, plus Rust SDK, `oncl` CLI, and `oncl-server` HTTP API. ([site](https://arynyklas.github.io/OpenNCALayer/)) |
+| [**OpenNCALayer**](https://github.com/arynyklas/OpenNCALayer) ⭐ 9 | Rust · WASM · Slint | Open-source, cross-platform replacement for Kazakhstan's NCALayer (Windows incl. Win7, macOS, Linux): drop-in `wss://127.0.0.1:13579`, browser extension (no root CA required), WASM-sandboxed plugins, TUF-signed auto-updates, plus Rust SDK, `oncl` CLI, and `oncl-server` HTTP API. ([site](https://arynyklas.github.io/OpenNCALayer/)) |
 | [**giga-serve**](https://github.com/arynyklas/giga-serve) | Python · CUDA | OpenAI-compatible embeddings server for `Giga-Embeddings-instruct-10B-A1.8B` using CUDA graphs and vLLM kernels: bit-identical vectors, 1.45–3× throughput on small requests, 4.4× lower latency on H200. |
 | [**tgin**](https://github.com/arynyklas/tgin) | Rust | Ingress and load balancer for high-load Telegram bots (my maintained fork). About 0.1 ms proxy overhead, up to 9.9k rps; the 1.0 LTS rewrite adds MTProto accounts. |
 | [**oh-my-pi**](https://github.com/arynyklas/oh-my-pi) | TypeScript · Bun | AI coding agent fork with a multi-tenant LLM auth gateway: ACLs, credential pools, audit. |
