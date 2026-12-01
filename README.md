@@ -7,8 +7,9 @@
 
 <p align="center">
   <a href="mailto:aryn@sek.su"><img alt="Email" src="https://img.shields.io/badge/aryn%40sek.su-mail-informational?style=flat-square&logo=protonmail&logoColor=white"></a>
-  <a href="https://t.me/arynyklas"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@arynyklas-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
+  <a href="https://t.me/arynme"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@arynme-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
   <a href="https://t.me/aryn_dev"><img alt="Channel" src="https://img.shields.io/badge/channel-@aryn__dev-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
+  <a href="https://gitlab.com/arynyklas"><img alt="GitLab" src="https://img.shields.io/badge/GitLab-arynyklas-FC6D26?style=flat-square&logo=gitlab&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/arynyklas/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-arynyklas-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=arynyklas&style=flat-square&color=blueviolet">
   <a href="https://github.com/arynyklas?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/arynyklas?style=flat-square&label=Followers&logo=github&color=181717"></a>
@@ -53,7 +54,7 @@
 
 #### AI infrastructure
 
-vLLM (speculative decoding, FP8 / NVFP4, 1M-token context) · llama.cpp · Envoy AI Gateway · Gateway API Inference Extension · NVIDIA GPU Operator · MIG · DCGM · PyTorch
+vLLM (speculative decoding, FP8 / NVFP4, 1M-token context) · llama.cpp · Envoy AI Gateway · Gateway API Inference Extension · NVIDIA GPU Operator · CUDA · MIG · DCGM · PyTorch
 
 #### CI/CD & Observability
 
@@ -81,7 +82,7 @@ React · Mantine · TanStack Query / Router · zod · Vite · Tailwind CSS · Ty
 
 #### Systems / Rust
 
-Tokio · axum · Serde · SQLx · Reqwest · clap · grammers (MTProto): proxies, e-signature middleware, migration and reconciliation tools
+Tokio · axum · Serde · SQLx · Reqwest · clap · Slint · WebAssembly (WASM) · TUF · grammers (MTProto): proxies, e-signature middleware, migration and reconciliation tools
 
 #### Databases
 
@@ -101,11 +102,13 @@ Linux · Bash · Make · just · Poetry · uv · ruff · ty · mypy · pytest ·
 
 | Repo | Stack | What it does |
 |------|-------|--------------|
+| [**OpenNCALayer**](https://github.com/arynyklas/OpenNCALayer) ⭐ 9 | Rust · WASM · Slint | Open-source, cross-platform replacement for Kazakhstan's NCALayer (Windows incl. Win7, macOS, Linux): drop-in `wss://127.0.0.1:13579`, browser extension (no root CA required), WASM-sandboxed plugins (35 ported modules), TUF-signed auto-updates, plus Rust SDK, `oncl` CLI, and `oncl-server` HTTP API. ([site](https://arynyklas.github.io/OpenNCALayer/)) |
+| [**giga-serve**](https://github.com/arynyklas/giga-serve) | Python · CUDA | OpenAI-compatible embeddings server for `Giga-Embeddings-instruct-10B-A1.8B` using CUDA graphs and vLLM kernels: bit-identical vectors, 1.45–3× throughput on small requests, 4.4× lower latency on H200. |
 | [**tgin**](https://github.com/arynyklas/tgin) | Rust | Ingress and load balancer for high-load Telegram bots (my maintained fork). About 0.1 ms proxy overhead, up to 9.9k rps; the 1.0 LTS rewrite adds MTProto accounts. |
-| [**open-ncalayer**](https://github.com/arynyklas/open-ncalayer) | Rust | Open-source, cross-platform replacement for NCALayer, Kazakhstan's e-signature browser middleware. |
 | [**oh-my-pi**](https://github.com/arynyklas/oh-my-pi) | TypeScript · Bun | AI coding agent fork with a multi-tenant LLM auth gateway: ACLs, credential pools, audit. |
-| [**tg_gifts_notifier**](https://github.com/arynyklas/tg_gifts_notifier) ⭐ 52 | Python · Telethon | Live notifier for new Telegram Gifts, runs [@gifts_detector](https://t.me/gifts_detector). |
-| [**SPOwnerBot**](https://github.com/arynyklas/SPOwnerBot) ⭐ 24 | Python · Telethon | Finds the owner of a sticker pack; about 40k users. |
+| [**domain_watcher**](https://github.com/arynyklas/domain_watcher) | Python | Periodic domain expiration monitor (RDAP, WHOIS, custom scripts) with multi-channel alerts (Telegram, Email, Discord, webhooks) and LLM-assisted WHOIS rule learning. ([docs](https://domain-watcher.readthedocs.io/)) |
+| [**tg_gifts_notifier**](https://github.com/arynyklas/tg_gifts_notifier) ⭐ 52 | Python · Telethon | Live notifier for new Telegram Gifts; powers [@gifts_detector](https://t.me/gifts_detector) (50k+ subscribers). |
+| [**SPOwnerBot**](https://github.com/arynyklas/SPOwnerBot) ⭐ 25 | Python · Telethon | Finds the owner of a sticker pack; about 40k users. |
 | [**ArynIDBot**](https://github.com/arynyklas/ArynIDBot) ⭐ 12 | Python · Telethon | Telegram ID and media metadata inspector. |
 | [**tma-template**](https://github.com/arynyklas/tma-template) | Python | Production-ready backend template for Telegram Mini Apps and bots. |
 
